@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monograph watch log · Before the next infusion</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/watch.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-page="watch.html"></header>
+
+<main id="main" class="page wide" tabindex="-1">
+  <p class="banner" id="banner"></p>
+
+  <div class="page-intro">
+    <h1>Monograph watch log</h1>
+    <p class="lede">This is the shared sheet for every product our field nurses give. Each Monday, the monograph date on file is checked against Health Canada, and any product with a newer monograph is triaged here before anything goes to the field.</p>
+  </div>
+
+  <section class="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-top">
+      <h2 id="sheet-title" class="sheet-title">Products and monograph dates</h2>
+      <p class="sheet-check"><span class="ico-inline" data-icon="clock"></span> Last weekly check: Monday, Dec 21, 2026, 8:00 am</p>
+    </div>
+
+    <div class="sheet-filters" role="group" aria-label="Filter the sheet">
+      <div class="field">
+        <label for="f-status">Status</label>
+        <select id="f-status">
+          <option value="">All statuses</option>
+          <option value="triage">Revised: triage</option>
+          <option value="update">In update</option>
+          <option value="released">Released to field</option>
+          <option value="current">Current</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-route">Route</label>
+        <select id="f-route">
+          <option value="">All routes</option>
+          <option value="IV">IV infusion</option>
+          <option value="SC">SC injection</option>
+        </select>
+      </div>
+      <div class="field field-grow">
+        <label for="f-text">Find a product or RNE</label>
+        <input id="f-text" type="search" autocomplete="off" spellcheck="false">
+      </div>
+      <p class="sheet-count" id="sheet-count" aria-live="polite"></p>
+    </div>
+
+    <div class="sheet-wrap" id="sheet-wrap" role="region" aria-labelledby="sheet-title" tabindex="0">
+      <table class="sheet-grid" id="sheet-grid">
+        <caption class="sr-only">Monograph watch log, 12 fictional products. Select a product name to see its detail below the sheet.</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="c-num"><span class="sr-only">Row</span><span aria-hidden="true">#</span></th>
+            <th scope="col" class="c-prod">Product</th>
+            <th scope="col" class="c-prog">Program</th>
+            <th scope="col" class="c-route">Route</th>
+            <th scope="col" class="c-date">Monograph date on file</th>
+            <th scope="col" class="c-found">Date found on Health Canada (weekly check Dec 21)</th>
+            <th scope="col" class="c-status">Status</th>
+            <th scope="col" class="c-leaf">Leaflet on the Field Nurse Drive</th>
+            <th scope="col" class="c-rne">RNE owner</th>
+            <th scope="col" class="c-next">Next review</th>
+          </tr>
+        </thead>
+        <tbody id="sheet-body"></tbody>
+      </table>
+    </div>
+    <p class="sheet-hint">Select a product name to open its detail. Quellara is the one in update this week.</p>
+  </section>
+
+  <section class="detail" id="detail" aria-labelledby="detail-title" hidden></section>
+
+  <section class="note-box auto-box" aria-labelledby="auto-title">
+    <h2 id="auto-title">How the weekly check could run on its own</h2>
+    <ol class="auto-steps">
+      <li>The sheet stores each product’s monograph date, as it does now.</li>
+      <li>Every Monday morning, a scheduled check looks up each product on Health Canada’s Drug Product Database and compares that date with the date on file.</li>
+      <li>Any difference flags the row as “Revised: triage” and opens a task for the Specialist, with the product and both dates in it.</li>
+      <li>When the dates match, the check just records that it ran, so the sheet shows when each product was last looked at.</li>
+    </ol>
+    <p>The way an update moves from this sheet to the nurses is on the <a href="process.html">Process</a> page.</p>
+    <p class="auto-end"><strong>This is a design. It isn’t connected to Health Canada.</strong></p>
+  </section>
+</main>
+
+<footer class="foot" data-auto></footer>
+<script src="data/script.js"></script>
+<script src="js/common.js"></script>
+<script src="js/watch.js"></script>
+</body>
+</html>

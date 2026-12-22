@@ -1,0 +1,2966 @@
+{
+ "meta": {
+  "title": "Before the next infusion",
+  "moduleCode": "QLR-UPD-2026-12",
+  "hubLine": "A 20-minute module for field nurses on applying a revised product monograph, with the education team's side of the same update.",
+  "disclaimer": "Concept sample with fictional data. Not affiliated with Cencora or Innomar Strategies.",
+  "illustrative": "Illustrative data. Fictional products, nurses and results.",
+  "caution": "This is a learning-design sample, not clinical guidance. The drug, the monograph and the program rules are made up and simplified. It has not had clinical review.",
+  "howMade": "Zulqar designed the module and wrote the storyboard and every line of the script. The pictures and voices were generated with AI tools and checked by hand. The code was written with AI coding assistants, and every path was tested.",
+  "byline": "Design, script and storyboard: Zulqar Nayen.",
+  "goal": "When Health Canada posts a revised product monograph for a drug that field nurses give, every nurse applies the change at their very next visit with that drug, every patient has the current Consumer Information Guide, and the education team can prove both.",
+  "terminal": "Given a revised product monograph, a field nurse applies each bedside change correctly at the next visit, keeps the patient's Consumer Information Guide current, and reports and documents as the program requires.",
+  "start": {
+   "button": "Start",
+   "blocked": "Sound is blocked in this browser. Select here to turn it on.",
+   "lead": "You're a field nurse with three Quellara patients on Thursday. The monograph just changed.",
+   "time": "About 20 minutes · Sound on, captions on"
+  },
+  "passRule": {
+   "n": 7,
+   "of": 8,
+   "required": "D2"
+  },
+  "wpm": 150,
+  "recordWpm": 155
+ },
+ "cast": [
+  {
+   "id": "maya",
+   "name": "Maya Thibodeau, RN",
+   "short": "Maya",
+   "face": "face_maya",
+   "intro": "That's you. Eight years as a field nurse in southeast New Brunswick."
+  },
+  {
+   "id": "claire",
+   "name": "Claire Arsenault, RN",
+   "short": "Claire",
+   "face": "face_claire",
+   "intro": "Your Regional Nurse Educator. She'll take you along on a visit."
+  },
+  {
+   "id": "gord",
+   "name": "Gord Belliveau",
+   "short": "Gord",
+   "face": "face_gord",
+   "intro": "Sixty-four, retired fisherman in Shediac. Infusion 6."
+  },
+  {
+   "id": "marie",
+   "name": "Marie Belliveau",
+   "short": "Marie",
+   "face": "face_marie",
+   "intro": "Gord's wife. She notices more than he lets on."
+  },
+  {
+   "id": "helene",
+   "name": "Hélène Cormier",
+   "short": "Hélène",
+   "face": "face_helene",
+   "intro": "Forty-one, a teacher in Moncton. Infusion 2, at the clinic."
+  },
+  {
+   "id": "sophie",
+   "name": "Sophie Cormier",
+   "short": "Sophie",
+   "face": "face_sophie",
+   "intro": "Hélène's daughter. She drives her mom home."
+  },
+  {
+   "id": "arthur",
+   "name": "Arthur LeBlanc",
+   "short": "Arthur",
+   "face": "face_arthur",
+   "intro": "Seventy-eight, in Moncton. Infusion 11.",
+   "inCastRow": false
+  },
+  {
+   "id": "doucet",
+   "name": "Mr. Doucet",
+   "short": "Mr. Doucet",
+   "face": "face_doucet",
+   "intro": "Seventy-nine, one of Claire's patients. This is his first infusion.",
+   "inCastRow": false
+  }
+ ],
+ "speakers": {
+  "NAR": "Narrator",
+  "CLAIRE": "Claire",
+  "MAYA": "Maya",
+  "GORD": "Gord",
+  "MARIE": "Marie",
+  "HELENE": "Hélène",
+  "SOPHIE": "Sophie",
+  "DOUCET": "Mr. Doucet"
+ },
+ "lines": {
+  "f01_nar": {
+   "id": "f01_nar",
+   "sp": "NAR",
+   "text": "Tuesday, a little before five. Maya Thibodeau has finished her last visit of the day.",
+   "dir": "Quiet, scene-setting, close to the mic.",
+   "src": "script"
+  },
+  "f02_nar": {
+   "id": "f02_nar",
+   "sp": "NAR",
+   "text": "Then her phone buzzes. The monograph for Quellara has changed. It's one of the drugs she gives.",
+   "dir": "A small lift of interest on 'has changed'.",
+   "src": "script"
+  },
+  "f03_nar": {
+   "id": "f03_nar",
+   "sp": "NAR",
+   "text": "She has three Quellara patients on Thursday. That's two days away.",
+   "dir": "A little weight on 'two days away'.",
+   "src": "script"
+  },
+  "f04_nar": {
+   "id": "f04_nar",
+   "sp": "NAR",
+   "text": "And on at least one of their fridges, last year's leaflet is still up.",
+   "dir": "Wry, observational.",
+   "src": "script"
+  },
+  "f05_maya": {
+   "id": "f05_maya",
+   "sp": "MAYA",
+   "text": "Okay. Let's see what changed.",
+   "dir": "Quietly, to herself. Not performed.",
+   "src": "script"
+  },
+  "f05_nar": {
+   "id": "f05_nar",
+   "sp": "NAR",
+   "text": "You're Maya. What you do on Thursday depends on what changed.",
+   "dir": "Direct to the listener. An invitation.",
+   "src": "script"
+  },
+  "g0_nar": {
+   "id": "g0_nar",
+   "sp": "NAR",
+   "text": "Before you open it, take a guess. Whose visit does this update change?",
+   "dir": "Curious, playful.",
+   "src": "script"
+  },
+  "g1_nar": {
+   "id": "g1_nar",
+   "sp": "NAR",
+   "text": "First, ride along with Claire on a visit. Then practise. Then it's Thursday, and you're on your own.",
+   "dir": "Clear, brisk, encouraging.",
+   "src": "script"
+  },
+  "w1_claire": {
+   "id": "w1_claire",
+   "sp": "CLAIRE",
+   "text": "Hi, it's Claire. Six things changed in the Quellara monograph, and four of them change your visits. Rather than read you the list, I'll take you along on one.",
+   "dir": "Bright, friendly, a colleague on the phone. Smile on the last sentence.",
+   "src": "script"
+  },
+  "w2_claire": {
+   "id": "w2_claire",
+   "sp": "CLAIRE",
+   "text": "This is Mr. Doucet. It's his first infusion, and he says he feels fine. I still don't touch the dose yet. First, we ask.",
+   "dir": "Storytelling. Slow down on 'First, we ask.'",
+   "src": "script"
+  },
+  "wa1_doucet": {
+   "id": "wa1_doucet",
+   "sp": "DOUCET",
+   "text": "No. My wife says I run cold.",
+   "dir": "Old man, gentle, amused.",
+   "src": "script"
+  },
+  "wa2_doucet": {
+   "id": "wa2_doucet",
+   "sp": "DOUCET",
+   "text": "I had a cold last month. It's long gone.",
+   "dir": "Matter of fact.",
+   "src": "script"
+  },
+  "wa3_doucet": {
+   "id": "wa3_doucet",
+   "sp": "DOUCET",
+   "text": "No, no. All good there.",
+   "dir": "A bit embarrassed, quick.",
+   "src": "script"
+  },
+  "w3_claire": {
+   "id": "w3_claire",
+   "sp": "CLAIRE",
+   "text": "That's the first change. Check for infection before every infusion, for every patient. If he'd had a fever or a new cough, I'd have stopped and called his prescriber.",
+   "dir": "Firm on 'every infusion, for every patient'. Then serious.",
+   "src": "script"
+  },
+  "w4_claire": {
+   "id": "w4_claire",
+   "sp": "CLAIRE",
+   "text": "He's clear, so now I mix. It's ten fifteen. And here's the second change: once it's diluted, you have eight hours to use it. It used to be twenty-four.",
+   "dir": "Practical. Stress 'eight hours'.",
+   "src": "script"
+  },
+  "w5_claire": {
+   "id": "w5_claire",
+   "sp": "CLAIRE",
+   "text": "Six fifteen tonight. Write both times on the bag, so nobody has to guess.",
+   "dir": "Pleased, quick.",
+   "src": "script"
+  },
+  "w5x_claire": {
+   "id": "w5x_claire",
+   "sp": "CLAIRE",
+   "text": "Not that one. Count eight hours on from ten fifteen.",
+   "dir": "Light, helpful.",
+   "src": "script"
+  },
+  "w6_claire": {
+   "id": "w6_claire",
+   "sp": "CLAIRE",
+   "text": "The infusion's finished, and he wants his lunch. But this was his first one, so I stay. Let some time pass.",
+   "dir": "Amused at first, then settling in.",
+   "src": "script"
+  },
+  "wa4_doucet": {
+   "id": "wa4_doucet",
+   "sp": "DOUCET",
+   "text": "Claire? My arm's gone all itchy.",
+   "dir": "Puzzled, a little worried.",
+   "src": "script"
+  },
+  "w7_claire": {
+   "id": "w7_claire",
+   "sp": "CLAIRE",
+   "text": "Forty minutes in. On the old thirty, I'd have been in my car. So now it's sixty minutes after the first and second infusions, and thirty from the third on.",
+   "dir": "Let the first two sentences land. Then clear numbers.",
+   "src": "script"
+  },
+  "w8_claire": {
+   "id": "w8_claire",
+   "sp": "CLAIRE",
+   "text": "He was fine once I'd followed the reaction protocol. But those hives are a possible adverse event, so I report them within one business day, even if I'm not sure Quellara caused them.",
+   "dir": "Reassuring, then firm on 'even if I'm not sure'.",
+   "src": "script"
+  },
+  "w9_claire": {
+   "id": "w9_claire",
+   "sp": "CLAIRE",
+   "text": "Last change. His leaflet's version three. Version four tells him when to call right away. So I swap it, and I ask him to tell me in his own words.",
+   "dir": "Warm, moving along.",
+   "src": "script"
+  },
+  "wa5_doucet": {
+   "id": "wa5_doucet",
+   "sp": "DOUCET",
+   "text": "If I get a fever on the weekend, I'll ring you Monday.",
+   "dir": "Confident. He thinks he has it right.",
+   "src": "script"
+  },
+  "w10_claire": {
+   "id": "w10_claire",
+   "sp": "CLAIRE",
+   "text": "He's close. But right away means that day, weekend or not. So I told him again, and then he said it back.",
+   "dir": "Kind, smiling.",
+   "src": "script"
+  },
+  "w11_claire": {
+   "id": "w11_claire",
+   "sp": "CLAIRE",
+   "text": "It's the version number. New leaflet given doesn't tell the next nurse which one.",
+   "dir": "Practical, colleague to colleague.",
+   "src": "script"
+  },
+  "w12_claire": {
+   "id": "w12_claire",
+   "sp": "CLAIRE",
+   "text": "So that's four. The other two don't touch your visit at all. Let's see if you can spot which ones.",
+   "dir": "Playful challenge.",
+   "src": "script"
+  },
+  "t3a_intro_claire": {
+   "id": "t3a_intro_claire",
+   "sp": "CLAIRE",
+   "text": "Here's the monograph, with all six edits marked. Two of them don't touch your visit. Open each one, and find them.",
+   "dir": "Close, friendly, a small challenge.",
+   "src": "script"
+  },
+  "t3a_e1_right_claire": {
+   "id": "t3a_e1_right_claire",
+   "sp": "CLAIRE",
+   "text": "Right, all three. It changes when you mix, and what you write on the bag.",
+   "dir": "Pleased.",
+   "src": "script"
+  },
+  "t3a_e1_wrong_claire": {
+   "id": "t3a_e1_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "Look at what happens to the solution after it's diluted. Who does that affect?",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_e2_right_claire": {
+   "id": "t3a_e2_right_claire",
+   "sp": "CLAIRE",
+   "text": "Yes, all three. You screen everyone, every time.",
+   "dir": "Firm, pleased.",
+   "src": "script"
+  },
+  "t3a_e2_wrong_claire": {
+   "id": "t3a_e2_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "Read the last sentence again. When does it ask you to check?",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_e3_right_claire": {
+   "id": "t3a_e3_right_claire",
+   "sp": "CLAIRE",
+   "text": "Exactly. Only Hélène's on her second. Gord and Arthur are back to thirty.",
+   "dir": "Impressed.",
+   "src": "script"
+  },
+  "t3a_e3_wrong_claire": {
+   "id": "t3a_e3_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "Check which infusions the sixty minutes applies to.",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_e4_right_claire": {
+   "id": "t3a_e4_right_claire",
+   "sp": "CLAIRE",
+   "text": "Right. All three get version four, and you ask them to say it back.",
+   "dir": "Warm.",
+   "src": "script"
+  },
+  "t3a_e4_wrong_claire": {
+   "id": "t3a_e4_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "This is Part Three, the patient's own information. Where does that end up?",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_e5_right_claire": {
+   "id": "t3a_e5_right_claire",
+   "sp": "CLAIRE",
+   "text": "That's one of the two. Good to know, but nothing changes on Thursday.",
+   "dir": "Delighted at the find.",
+   "src": "script"
+  },
+  "t3a_e5_wrong_claire": {
+   "id": "t3a_e5_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "Trial data helps you answer questions, but does it change a step you take?",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_e6_right_claire": {
+   "id": "t3a_e6_right_claire",
+   "sp": "CLAIRE",
+   "text": "Yes, this is one of the two. A new address doesn't change a visit.",
+   "dir": "Delighted, a bit amused.",
+   "src": "script"
+  },
+  "t3a_e6_wrong_claire": {
+   "id": "t3a_e6_wrong_claire",
+   "sp": "CLAIRE",
+   "text": "Is there anything here you'd do differently on Thursday?",
+   "dir": "A hint, not a correction. Curious tone.",
+   "src": "script"
+  },
+  "t3a_done_claire": {
+   "id": "t3a_done_claire",
+   "sp": "CLAIRE",
+   "text": "That's the reading done. Now let's put it on Thursday's list.",
+   "dir": "Upbeat.",
+   "src": "script"
+  },
+  "t3a_nudge_claire": {
+   "id": "t3a_nudge_claire",
+   "sp": "CLAIRE",
+   "text": "Take your time. When you're ready, open the next edit in the margin.",
+   "dir": "Gentle. Played once after 12 seconds with nothing selected.",
+   "src": "added"
+  },
+  "t3a_nudge2_claire": {
+   "id": "t3a_nudge2_claire",
+   "sp": "CLAIRE",
+   "text": "Not sure? Show me where will point you to the sentence that answers it.",
+   "dir": "Gentle. Played once after 12 seconds on an open edit.",
+   "src": "added"
+  },
+  "t3b_intro_claire": {
+   "id": "t3b_intro_claire",
+   "sp": "CLAIRE",
+   "text": "Set each patient's observation time and the leaflet you'll bring. Then check it.",
+   "dir": "Coach voice.",
+   "src": "script"
+  },
+  "t3b_right_claire": {
+   "id": "t3b_right_claire",
+   "sp": "CLAIRE",
+   "text": "That's Thursday sorted. Hélène gets the longer watch, and everyone gets version four.",
+   "dir": "Pleased.",
+   "src": "script"
+  },
+  "t3b_helene30_claire": {
+   "id": "t3b_helene30_claire",
+   "sp": "CLAIRE",
+   "text": "Hélène is on her second infusion. Look at edit three again.",
+   "dir": "Hint.",
+   "src": "script"
+  },
+  "t3b_sixty_claire": {
+   "id": "t3b_sixty_claire",
+   "sp": "CLAIRE",
+   "text": "Sixty minutes is only for infusions one and two. What number is this one?",
+   "dir": "Hint.",
+   "src": "script"
+  },
+  "t3b_v3_claire": {
+   "id": "t3b_v3_claire",
+   "sp": "CLAIRE",
+   "text": "Version three doesn't have the new call-right-away section. Which one is on the Drive now?",
+   "dir": "Hint.",
+   "src": "script"
+  },
+  "t3b_unset_claire": {
+   "id": "t3b_unset_claire",
+   "sp": "CLAIRE",
+   "text": "Pick an observation time and a leaflet for all three patients first.",
+   "dir": "Neutral.",
+   "src": "added"
+  },
+  "t3b_guess_yes_claire": {
+   "id": "t3b_guess_yes_claire",
+   "sp": "CLAIRE",
+   "text": "And your guess on Tuesday was right. All three visits change.",
+   "dir": "Genuinely impressed.",
+   "src": "script"
+  },
+  "t3b_guess_no_claire": {
+   "id": "t3b_guess_no_claire",
+   "sp": "CLAIRE",
+   "text": "On Tuesday you weren't sure it was everyone. It is. All three visits change.",
+   "dir": "Kind, no blame.",
+   "src": "script"
+  },
+  "t3b_end_claire": {
+   "id": "t3b_end_claire",
+   "sp": "CLAIRE",
+   "text": "I won't be with you on Thursday. Trust what you've practised. See you after.",
+   "dir": "Warm send-off.",
+   "src": "script"
+  },
+  "dg_nar1": {
+   "id": "dg_nar1",
+   "sp": "NAR",
+   "text": "Thursday, nine-thirty. Gord's kitchen in Shediac. Marie has the coffee on.",
+   "dir": "Scene-setting. SHED-ee-ack.",
+   "src": "script"
+  },
+  "dg_gord1": {
+   "id": "dg_gord1",
+   "sp": "GORD",
+   "text": "There she is. You'll want a coffee before you start sticking me.",
+   "dir": "Dry, friendly Maritime humour.",
+   "src": "script"
+  },
+  "dg_marie1": {
+   "id": "dg_marie1",
+   "sp": "MARIE",
+   "text": "He's been coughing all week. Tell her, Gord.",
+   "dir": "A little worried, a little cross with him.",
+   "src": "script"
+  },
+  "dg_gord2": {
+   "id": "dg_gord2",
+   "sp": "GORD",
+   "text": "It's a tickle. It's December.",
+   "dir": "Playing it down.",
+   "src": "script"
+  },
+  "d1_cons_nar": {
+   "id": "d1_cons_nar",
+   "sp": "NAR",
+   "text": "If Gord can't have his infusion today, the dose you mixed can't be kept. It goes in the waste bin.",
+   "dir": "Plain, no drama.",
+   "src": "script"
+  },
+  "dq_temp_maya": {
+   "id": "dq_temp_maya",
+   "sp": "MAYA",
+   "text": "Thirty-eight point three.",
+   "dir": "Quiet, noting it. A flicker of concern.",
+   "src": "script"
+  },
+  "dq_cough_gord": {
+   "id": "dq_cough_gord",
+   "sp": "GORD",
+   "text": "Just the tickle. Since Sunday.",
+   "dir": "Playing it down.",
+   "src": "script"
+  },
+  "dq_cough_marie": {
+   "id": "dq_cough_marie",
+   "sp": "MARIE",
+   "text": "That's not a tickle, Gord.",
+   "dir": "Flat, fed up with him, fond.",
+   "src": "script"
+  },
+  "dq_fever_gord": {
+   "id": "dq_fever_gord",
+   "sp": "GORD",
+   "text": "I was a bit hot last night. But who isn't, with the woodstove going.",
+   "dir": "Shrugging it off.",
+   "src": "script"
+  },
+  "dq_burn_gord": {
+   "id": "dq_burn_gord",
+   "sp": "GORD",
+   "text": "No. And Marie doesn't need to hear about that.",
+   "dir": "Mock dignity.",
+   "src": "script"
+  },
+  "d2_right_maya": {
+   "id": "d2_right_maya",
+   "sp": "MAYA",
+   "text": "Gord, we're not going to do it today. With a fever and that cough, the new guidance says we hold it and talk to your doctor first.",
+   "dir": "RETAKE: the old take was too fast (184 wpm). Kind but clear, unhurried, about 150 wpm.",
+   "src": "script"
+  },
+  "d2_right_gord": {
+   "id": "d2_right_gord",
+   "sp": "GORD",
+   "text": "Well. Marie wins again.",
+   "dir": "Wry.",
+   "src": "script"
+  },
+  "d2_right_marie": {
+   "id": "d2_right_marie",
+   "sp": "MARIE",
+   "text": "Thank you.",
+   "dir": "Relieved.",
+   "src": "script"
+  },
+  "d2_cons_nar": {
+   "id": "d2_cons_nar",
+   "sp": "NAR",
+   "text": "Two days later, Gord was admitted to hospital with pneumonia.",
+   "dir": "Quiet, serious. Not dramatic.",
+   "src": "script"
+  },
+  "d2_back_nar": {
+   "id": "d2_back_nar",
+   "sp": "NAR",
+   "text": "Back to Thursday morning. This time, the infusion waits.",
+   "dir": "Calm reset.",
+   "src": "script"
+  },
+  "dc_maya": {
+   "id": "dc_maya",
+   "sp": "MAYA",
+   "text": "Hi, it's Maya. I've held Gord Belliveau's Quellara today. He's thirty-eight three, with a cough since Sunday.",
+   "dir": "On the phone to a doctor's office. Efficient, unhurried.",
+   "src": "script"
+  },
+  "dg_marie2": {
+   "id": "dg_marie2",
+   "sp": "MARIE",
+   "text": "Is that paper still any good? I keep it up there so we remember.",
+   "dir": "Genuine question.",
+   "src": "script"
+  },
+  "d4_gord": {
+   "id": "d4_gord",
+   "sp": "GORD",
+   "text": "So I call you if I get a fever over thirty-nine or so?",
+   "dir": "Checking, a bit unsure.",
+   "src": "script"
+  },
+  "d4_cons_nar": {
+   "id": "d4_cons_nar",
+   "sp": "NAR",
+   "text": "A month later, the old leaflet is still on the fridge. It doesn't say to call about a fever.",
+   "dir": "Observational.",
+   "src": "script"
+  },
+  "d4b_right_gord": {
+   "id": "d4b_right_gord",
+   "sp": "GORD",
+   "text": "Any fever. Okay. Marie, you heard that.",
+   "dir": "Taking it in.",
+   "src": "script"
+  },
+  "d4b_right_marie": {
+   "id": "d4b_right_marie",
+   "sp": "MARIE",
+   "text": "I heard it.",
+   "dir": "Firm, a little amused.",
+   "src": "script"
+  },
+  "d4b_wrong_nar": {
+   "id": "d4b_wrong_nar",
+   "sp": "NAR",
+   "text": "Gord waited for thirty-nine.",
+   "dir": "Quiet. Let it land.",
+   "src": "script"
+  },
+  "dg_nar_end": {
+   "id": "dg_nar_end",
+   "sp": "NAR",
+   "text": "Gord's prescriber saw him that afternoon. His infusion was rebooked for the following week.",
+   "dir": "Calm wrap-up.",
+   "src": "script"
+  },
+  "dt_nar": {
+   "id": "dt_nar",
+   "sp": "NAR",
+   "text": "One o'clock. Snow has closed the roads, and Hélène's one-thirty has just become four.",
+   "dir": "Tension rising a little.",
+   "src": "script"
+  },
+  "dh_nar1": {
+   "id": "dh_nar1",
+   "sp": "NAR",
+   "text": "Five past four. Hélène's just made it in, with her daughter Sophie.",
+   "dir": "Relief, slightly out of breath.",
+   "src": "script"
+  },
+  "dh_helene1": {
+   "id": "dh_helene1",
+   "sp": "HELENE",
+   "text": "Sorry, sorry. The bridge was a parking lot.",
+   "dir": "Flustered, apologetic.",
+   "src": "script"
+  },
+  "dh_sophie1": {
+   "id": "dh_sophie1",
+   "sp": "SOPHIE",
+   "text": "We left at two.",
+   "dir": "Teen, flat, a bit fed up.",
+   "src": "script"
+  },
+  "dh_nar2": {
+   "id": "dh_nar2",
+   "sp": "NAR",
+   "text": "Her dose is in the clinic fridge. The pharmacy assistant mixed it this morning, for one-thirty.",
+   "dir": "Neutral. Don't give anything away.",
+   "src": "script"
+  },
+  "d6_cons_nar": {
+   "id": "d6_cons_nar",
+   "sp": "NAR",
+   "text": "The charge nurse caught it at the pump.",
+   "dir": "Plain.",
+   "src": "script"
+  },
+  "dh_nar3": {
+   "id": "dh_nar3",
+   "sp": "NAR",
+   "text": "A fresh dose. The infusion runs without a problem.",
+   "dir": "Calm.",
+   "src": "script"
+  },
+  "d7_cons_nar": {
+   "id": "d7_cons_nar",
+   "sp": "NAR",
+   "text": "Forty minutes after the infusion, on the drive home, the hives started.",
+   "dir": "Quiet, serious.",
+   "src": "script"
+  },
+  "dh_sophie2": {
+   "id": "dh_sophie2",
+   "sp": "SOPHIE",
+   "text": "Can she go now? She was fine last time, and I have to get my brother from hockey.",
+   "dir": "Impatient but polite.",
+   "src": "script"
+  },
+  "d7_back_nar": {
+   "id": "d7_back_nar",
+   "sp": "NAR",
+   "text": "Back in the clinic. Sophie's still waiting for an answer.",
+   "dir": "Calm reset.",
+   "src": "script"
+  },
+  "d8_right_sophie": {
+   "id": "d8_right_sophie",
+   "sp": "SOPHIE",
+   "text": "Fine. An hour. I'll text my brother.",
+   "dir": "Grudging, but fair.",
+   "src": "script"
+  },
+  "d8_right_helene": {
+   "id": "d8_right_helene",
+   "sp": "HELENE",
+   "text": "Thank you for telling me why.",
+   "dir": "Grateful.",
+   "src": "script"
+  },
+  "dh_nar_end": {
+   "id": "dh_nar_end",
+   "sp": "NAR",
+   "text": "Hélène went home at ten past six, with version four of her leaflet in her bag.",
+   "dir": "Calm close.",
+   "src": "script"
+  },
+  "r_pass_nar": {
+   "id": "r_pass_nar",
+   "sp": "NAR",
+   "text": "That's Thursday done. Gord was held and reported, Hélène had a fresh dose and the longer watch, and both of them have the new leaflet.",
+   "dir": "Warm, quietly satisfied.",
+   "src": "script"
+  },
+  "r_notyet_nar": {
+   "id": "r_notyet_nar",
+   "sp": "NAR",
+   "text": "Thursday had a couple of slips. Have a look at the ones you missed, then try the visits again.",
+   "dir": "Encouraging, no blame.",
+   "src": "script"
+  },
+  "d4b_A_maya": {
+   "id": "d4b_A_maya",
+   "sp": "MAYA",
+   "text": "Close. Over thirty-nine, call me that day. If it's lower than that, rest up and keep an eye on it.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  },
+  "d4b_B_maya": {
+   "id": "d4b_B_maya",
+   "sp": "MAYA",
+   "text": "Any fever at all, or chills, or a new cough, or burning when you pee. Call me that same day.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  },
+  "d4b_C_maya": {
+   "id": "d4b_C_maya",
+   "sp": "MAYA",
+   "text": "That's right. And if it's still there after two days, call your family doctor about it.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  },
+  "d8_A_maya": {
+   "id": "d8_A_maya",
+   "sp": "MAYA",
+   "text": "I get it. The new guidance asks for sixty minutes after the first two infusions. Today is the last time.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  },
+  "d8_B_maya": {
+   "id": "d8_B_maya",
+   "sp": "MAYA",
+   "text": "I'm sorry, it's the company's policy now, so there's really nothing I'm able to do about it today.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  },
+  "d8_C_maya": {
+   "id": "d8_C_maya",
+   "sp": "MAYA",
+   "text": "If she feels okay and promises to call us if anything changes at home, she can head out now.",
+   "dir": "Spoken choice, played after the learner picks it. Natural, kind.",
+   "src": "script"
+  }
+ },
+ "chapters": [
+  {
+   "id": "film",
+   "n": 0,
+   "title": "Tuesday evening",
+   "long": "Opening film",
+   "merrill": "Problem",
+   "gagne": [
+    1
+   ],
+   "screens": [
+    {
+     "id": "0.1",
+     "img": "car_evening",
+     "push": "slow",
+     "intro": [
+      "maya"
+     ],
+     "lines": [
+      "f01_nar"
+     ],
+     "action": "Watch",
+     "merrill": "Problem",
+     "gagne": [
+      1
+     ],
+     "sl": {
+      "scene": "0 Opening",
+      "slide": "0.1 Car at dusk",
+      "layers": "Captions, intro card (Maya)",
+      "states": "-",
+      "vars": "-",
+      "trig": "Timeline starts: play f01_nar; slow zoom (Pan & Zoom) 10 s; at end, jump to 0.2",
+      "player": "Seekbar, captions, Prev/Next"
+     }
+    },
+    {
+     "id": "0.2",
+     "img": "car_phone_close",
+     "overlay": "notification",
+     "lines": [
+      "f02_nar"
+     ],
+     "action": "Watch",
+     "merrill": "Problem",
+     "gagne": [
+      1
+     ],
+     "sl": {
+      "scene": "0 Opening",
+      "slide": "0.2 Phone",
+      "layers": "Notification (text box on the blank phone screen)",
+      "states": "Notification: hidden, shown (slide-in)",
+      "vars": "-",
+      "trig": "At 0.4 s show Notification layer",
+      "player": "Seekbar, captions"
+     }
+    },
+    {
+     "id": "0.3",
+     "img": "visit_list_close",
+     "overlay": "visitList",
+     "lines": [
+      "f03_nar"
+     ],
+     "action": "Watch",
+     "merrill": "Problem",
+     "gagne": [
+      1
+     ],
+     "sl": {
+      "scene": "0 Opening",
+      "slide": "0.3 Visit list",
+      "layers": "Visit list",
+      "states": "Rows: normal, highlighted (Quellara)",
+      "vars": "-",
+      "trig": "Rows animate in on cue points",
+      "player": "Seekbar, captions"
+     }
+    },
+    {
+     "id": "0.4",
+     "img": "fridge_leaflet",
+     "overlay": "leafletV3",
+     "lines": [
+      "f04_nar"
+     ],
+     "action": "Watch",
+     "merrill": "Problem",
+     "gagne": [
+      1
+     ],
+     "sl": {
+      "scene": "0 Opening",
+      "slide": "0.4 Fridge",
+      "layers": "-",
+      "states": "-",
+      "vars": "-",
+      "trig": "\"Version 3\" text on the leaflet area",
+      "player": "Seekbar, captions"
+     }
+    },
+    {
+     "id": "0.5",
+     "img": "car_evening",
+     "push": "close",
+     "lines": [
+      "f05_maya",
+      1000,
+      "f05_nar"
+     ],
+     "action": "Watch, then Continue",
+     "merrill": "Problem",
+     "gagne": [
+      1
+     ],
+     "sl": {
+      "scene": "0 Opening",
+      "slide": "0.5 Maya",
+      "layers": "-",
+      "states": "-",
+      "vars": "-",
+      "trig": "1 s gap between Maya and narrator; Continue shows at timeline end",
+      "player": "Seekbar, captions, Continue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goals",
+   "n": 1,
+   "title": "A first guess, then the plan",
+   "merrill": "Problem",
+   "gagne": [
+    2,
+    3
+   ],
+   "screens": [
+    {
+     "id": "1a",
+     "img": "car_evening",
+     "dark": true,
+     "lines": [
+      "g0_nar"
+     ],
+     "action": "Pick the patients the update might affect, then Keep my guess (not scored)",
+     "merrill": "Problem (prediction)",
+     "gagne": [
+      3
+     ],
+     "heading": "Whose visit does this update change?",
+     "body": "Pick everyone you think it affects. It isn't scored, and we'll come back to it.",
+     "sl": {
+      "scene": "1 Plan",
+      "slide": "1a First guess",
+      "layers": "-",
+      "states": "Patient cards: normal, selected",
+      "vars": "guessGord, guessHelene, guessArthur",
+      "trig": "Card click toggles its variable; Keep my guess jumps to 1b; the values come back on the prep board",
+      "player": "Captions, Keep my guess"
+     }
+    },
+    {
+     "id": "1b",
+     "img": "car_evening",
+     "dark": true,
+     "lines": [
+      "g1_nar"
+     ],
+     "action": "Read, then Join Claire",
+     "merrill": "Problem",
+     "gagne": [
+      2
+     ],
+     "heading": "By Thursday, you'll be able to:",
+     "bullets": [
+      "pick out what changes at the bedside when a monograph is revised, and for which patients",
+      "screen, mix, watch and teach the way the new monograph asks",
+      "report a possible adverse event on time and write a complete visit note"
+     ],
+     "body": "First you'll join Claire, your Regional Nurse Educator, on a visit. Then you'll practise with her help. Then it's Thursday, and your first answer counts. You pass with 7 of 8, and one of them is a safety decision that has to be right.",
+     "button": "Join Claire",
+     "sl": {
+      "scene": "1 Plan",
+      "slide": "1b Objectives",
+      "layers": "-",
+      "states": "Continue: normal, pulse",
+      "vars": "-",
+      "trig": "Narration g1_nar on timeline; Join Claire never locked",
+      "player": "Captions, Join Claire"
+     }
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "n": 2,
+   "title": "Watch: ride along with Claire",
+   "merrill": "Demonstration",
+   "gagne": [
+    4,
+    5
+   ],
+   "screens": [
+    {
+     "id": "2.1",
+     "img": "claire_call",
+     "intro": [
+      "claire"
+     ],
+     "lines": [
+      "w1_claire"
+     ],
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.1 Hello",
+      "layers": "Intro card (Claire)",
+      "states": "-",
+      "vars": "-",
+      "trig": "Video-call frame; captions on",
+      "player": "Full player bar"
+     }
+    },
+    {
+     "id": "2.2",
+     "img": "worked_example_1",
+     "intro": [
+      "doucet"
+     ],
+     "lines": [
+      "w2_claire"
+     ],
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.2 Before the dose",
+      "layers": "Intro card (Mr. Doucet), Your turn 1",
+      "states": "Change chips 1 to 4: empty, filled",
+      "vars": "changesFound",
+      "trig": "Timeline end shows Your turn 1",
+      "player": "Full player bar"
+     }
+    },
+    {
+     "id": "T1",
+     "act": "ACT1",
+     "img": "worked_example_1",
+     "lines": [
+      "w3_claire"
+     ],
+     "chip": 1,
+     "action": "Your turn 1: ask three infection questions and hear his answers",
+     "merrill": "Demonstration (guided)",
+     "gagne": [
+      5,
+      6
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.2 Your turn 1 (layer)",
+      "layers": "Question layer, player hidden",
+      "states": "Question buttons: normal, asked",
+      "vars": "askedFever, askedCough, askedUrine",
+      "trig": "Each button plays his answer; all three asked: Continue pulses; on close play w3_claire and fill chip 1",
+      "player": "Player hidden while the layer shows"
+     }
+    },
+    {
+     "id": "2.3",
+     "img": "worked_example_2",
+     "lines": [
+      "w4_claire"
+     ],
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ]
+    },
+    {
+     "id": "T2",
+     "act": "ACT2",
+     "img": "worked_example_2",
+     "chip": 2,
+     "action": "Your turn 2: set the discard-by time on the label",
+     "merrill": "Demonstration (guided)",
+     "gagne": [
+      5,
+      6,
+      7
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.3 Your turn 2 (layer)",
+      "layers": "Label layer",
+      "states": "Clock hand: 24 positions (rotate by variable)",
+      "vars": "discardHour",
+      "trig": "Later/Earlier add or take one hour; Write it on the label: if discardHour = 18 play w5_claire and fill chip 2, else play w5x_claire",
+      "player": "Player hidden while the layer shows"
+     }
+    },
+    {
+     "id": "2.4",
+     "img": "doucet_watch",
+     "lines": [
+      "w6_claire"
+     ],
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ]
+    },
+    {
+     "id": "T3",
+     "act": "ACT3",
+     "img": "doucet_watch",
+     "lines": [
+      "w7_claire"
+     ],
+     "chip": 3,
+     "action": "Your turn 3: let time pass until something happens",
+     "merrill": "Demonstration (guided)",
+     "gagne": [
+      5,
+      6
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.4 Your turn 3 (layer)",
+      "layers": "Wait layer; Hives (base image change)",
+      "states": "Clock: 0, 10, 20, 30, 40",
+      "vars": "minutesWaited",
+      "trig": "Each click adds 10 to minutesWaited; at 40 crossfade to doucet_hives, play wa4_doucet, then w7_claire and fill chip 3",
+      "player": "Player hidden while the layer shows"
+     }
+    },
+    {
+     "id": "2.5",
+     "img": "doucet_hives",
+     "lines": [
+      "w8_claire"
+     ],
+     "sop": true,
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ]
+    },
+    {
+     "id": "2.6",
+     "img": "worked_example_3",
+     "lines": [
+      "w9_claire"
+     ],
+     "action": "Watch",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ]
+    },
+    {
+     "id": "T4",
+     "act": "ACT4",
+     "img": "worked_example_3",
+     "lines": [
+      "w10_claire"
+     ],
+     "chip": 4,
+     "action": "Your turn 4: listen to his teach-back and judge it",
+     "merrill": "Demonstration (guided)",
+     "gagne": [
+      5,
+      6,
+      7
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.6 Your turn 4 (layer)",
+      "layers": "Question layer",
+      "states": "Options: normal, selected, right",
+      "vars": "act4_answer",
+      "trig": "Play wa5_doucet, show options; any answer shows the right one, then w10_claire; fill chip 4",
+      "player": "Player hidden while the layer shows"
+     }
+    },
+    {
+     "id": "T5",
+     "act": "ACT5",
+     "img": "worked_example_3",
+     "lines": [
+      "w11_claire"
+     ],
+     "action": "Your turn 5: find what's missing from the visit note",
+     "merrill": "Demonstration (guided)",
+     "gagne": [
+      5,
+      6,
+      7
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.7 Your turn 5 (layer)",
+      "layers": "Note layer",
+      "states": "Options: normal, selected, right",
+      "vars": "act5_answer",
+      "trig": "Any answer shows the right one, then w11_claire",
+      "player": "Player hidden while the layer shows"
+     }
+    },
+    {
+     "id": "2.8",
+     "img": "claire_call",
+     "lines": [
+      "w12_claire"
+     ],
+     "action": "Watch, then Continue",
+     "merrill": "Demonstration",
+     "gagne": [
+      4
+     ],
+     "sl": {
+      "scene": "2 Ride along",
+      "slide": "2.8 Two left to find",
+      "layers": "-",
+      "states": "-",
+      "vars": "-",
+      "trig": "Continue jumps to 3a",
+      "player": "Full player bar, Continue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "try-redline",
+   "n": 3,
+   "title": "Try: read the update",
+   "long": "Try: read the update and prepare for Thursday",
+   "merrill": "Application (coached)",
+   "gagne": [
+    6,
+    7
+   ],
+   "screens": [
+    {
+     "id": "3a",
+     "lines": [
+      "t3a_intro_claire"
+     ],
+     "action": "Open each of the six edits, find the two that change nothing; answer Q1 (and Q2 if Yes)",
+     "merrill": "Application (coached)",
+     "gagne": [
+      6,
+      7
+     ],
+     "feedback": "Claire voices right or hint lines; Show me where rings the sentence; two wrong tries offer Show me the answer",
+     "sl": {
+      "scene": "3 Try",
+      "slide": "3a Redline viewer",
+      "layers": "Decision card (one per edit), Claire guide card, Show me where ring, Answer shown",
+      "states": "Edit markers: open, sorted, shown; Ring: hidden, shown",
+      "vars": "edit1..edit6 (0 open, 1 right, 2 shown), tries1..tries6, voiceOn",
+      "trig": "Marker click shows decision card layer; Yes shows Q2; wrong adjusts triesN, shows hint and ring; triesN = 2 shows Show me the answer; all six sorted: play t3a_done_claire, Next state = pulse",
+      "player": "Voice toggle, Next"
+     }
+    }
+   ]
+  },
+  {
+   "id": "try-prep",
+   "n": 3,
+   "title": "Try: prepare Thursday",
+   "merrill": "Application (coached)",
+   "gagne": [
+    6,
+    7
+   ],
+   "screens": [
+    {
+     "id": "3b",
+     "lines": [
+      "t3b_intro_claire"
+     ],
+     "action": "Set observation and leaflet for three patients; Check",
+     "merrill": "Application (coached)",
+     "gagne": [
+      6,
+      7
+     ],
+     "feedback": "Per-field marks and Claire's hint; Show me where opens the redline at edit 3 or 4",
+     "sl": {
+      "scene": "3 Try",
+      "slide": "3b Thursday prep board",
+      "layers": "Side sheet (redline, edit 3 or 4), Feedback",
+      "states": "Segmented buttons: selected/unselected; field marks: ok, check this",
+      "vars": "obsGord, obsHelene, obsArthur, leafGord, leafHelene, leafArthur",
+      "trig": "Check: if any Helene=30 show helene30 hint; else if any 60 for Gord/Arthur show sixty hint; else if any v3 show v3 hint; all right: t3b_right_claire, then the line that matches the first guess, then t3b_end_claire",
+      "player": "Voice toggle, Next"
+     }
+    },
+    {
+     "id": "3c",
+     "action": "Read the transition card, Continue",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ],
+     "body": "Thursday. Your first answer counts from here.",
+     "sl": {
+      "scene": "3 Try",
+      "slide": "3c Transition",
+      "layers": "-",
+      "states": "-",
+      "vars": "-",
+      "trig": "Continue jumps to scene 4",
+      "player": "Continue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "do-gord",
+   "n": 4,
+   "title": "Do: Gord, at home",
+   "long": "Visit 1: Gord, at home in Shediac, 9:30",
+   "merrill": "Application (scored)",
+   "gagne": [
+    6,
+    7,
+    8
+   ],
+   "screens": [
+    {
+     "id": "4.1",
+     "img": "gord_kitchen_establishing",
+     "intro": [
+      "gord",
+      "marie"
+     ],
+     "lines": [
+      "dg_nar1",
+      "dg_gord1"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ],
+     "sl": {
+      "scene": "4 Do: Thursday",
+      "slide": "4.1 Gord's kitchen",
+      "layers": "HUD (master), intro cards",
+      "states": "Pips: empty, right, missed",
+      "vars": "score_first, skill_read, skill_act, skill_teach",
+      "trig": "Room tone on; dialogue on timeline",
+      "player": "Pause, replay line, captions (no seek in Do)"
+     }
+    },
+    {
+     "id": "4.1b",
+     "img": "gord_cough",
+     "lines": [
+      "dg_marie1",
+      "dg_gord2"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "D1",
+     "check": "D1",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.2",
+     "find": "FIND",
+     "img": "gord_cough",
+     "action": "Check Gord: take his temperature and ask three questions; the findings are pinned to a card (not scored)",
+     "merrill": "Application (unguided)",
+     "gagne": [
+      6
+     ],
+     "sl": {
+      "scene": "4 Do: Thursday",
+      "slide": "4.2 Check Gord",
+      "layers": "Finding card (one state per finding)",
+      "states": "Buttons: normal, done",
+      "vars": "foundTemp, foundCough, foundFever, foundBurning",
+      "trig": "Each button plays the answer and adds the finding; all four done: Continue shows",
+      "player": "Pause, replay line, captions"
+     }
+    },
+    {
+     "id": "D2",
+     "check": "D2",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.3",
+     "card": "call",
+     "img": "maya_phone",
+     "lines": [
+      "dc_maya"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "D3",
+     "check": "D3",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.4",
+     "img": "fridge_leaflet",
+     "overlay": "leafletV3",
+     "lines": [
+      "dg_marie2"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "D4",
+     "check": "D4",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "D4b",
+     "check": "D4b",
+     "img": "teachback",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "D5",
+     "check": "D5",
+     "img": "maya_car_day",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.5",
+     "img": "gord_better",
+     "tag": "A week later",
+     "lines": [
+      "dg_nar_end"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      7
+     ]
+    },
+    {
+     "id": "4.6",
+     "transition": true,
+     "lines": [
+      "dt_nar"
+     ],
+     "action": "Continue",
+     "merrill": "Integration (transfer)",
+     "gagne": [
+      6
+     ],
+     "body": "Visit 2 of 2 · Hélène, at the clinic.",
+     "sl": {
+      "scene": "4 Do: Thursday",
+      "slide": "4.6 Visit 2 card",
+      "layers": "-",
+      "states": "-",
+      "vars": "-",
+      "trig": "Continue jumps to 4.7",
+      "player": "Continue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "do-helene",
+   "n": 4,
+   "title": "Do: Hélène, at the clinic",
+   "long": "Visit 2: Hélène, at the clinic in Moncton",
+   "merrill": "Application (scored), transfer",
+   "gagne": [
+    6,
+    7,
+    8
+   ],
+   "screens": [
+    {
+     "id": "4.7",
+     "img": "clinic_establishing",
+     "intro": [
+      "helene",
+      "sophie"
+     ],
+     "lines": [
+      "dh_nar1",
+      1000,
+      "dh_helene1",
+      "dh_sophie1"
+     ],
+     "action": "Watch",
+     "merrill": "Integration (transfer)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "4.8",
+     "card": "label",
+     "img": "clinic_label",
+     "lines": [
+      "dh_nar2"
+     ],
+     "action": "Read the label (zoom available)",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "D6",
+     "check": "D6",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.9",
+     "img": "helene_chair",
+     "lines": [
+      "dh_nar3"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "4.10",
+     "img": "helene_chair",
+     "lines": [
+      "dh_sophie2"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6
+     ]
+    },
+    {
+     "id": "D7",
+     "check": "D7",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "D8",
+     "check": "D8",
+     "img": "helene_chair",
+     "merrill": "Application (scored)",
+     "gagne": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "4.11",
+     "img": "helene_leaving",
+     "lines": [
+      "dh_nar_end"
+     ],
+     "action": "Watch",
+     "merrill": "Application (scored)",
+     "gagne": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "n": 5,
+   "title": "Your results",
+   "merrill": "Integration",
+   "gagne": [
+    8,
+    9
+   ],
+   "screens": [
+    {
+     "id": "5a",
+     "lines": [
+      "r_pass_nar|r_notyet_nar"
+     ],
+     "action": "Review results; follow links back to where each was taught; Retake the visits",
+     "merrill": "Integration",
+     "gagne": [
+      8,
+      9
+     ],
+     "sl": {
+      "scene": "5 Wrap",
+      "slide": "5a Results",
+      "layers": "Passed, Not yet",
+      "states": "Skill meters (3)",
+      "vars": "score_first, d2_first, passed",
+      "trig": "If score_first >= 7 and d2_first = True show Passed layer, else Not yet; Retake resets the Do variables and jumps to 4.1 (attempt 2)",
+      "player": "Continue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wrap",
+   "n": 5,
+   "title": "Take it with you",
+   "merrill": "Integration",
+   "gagne": [
+    9
+   ],
+   "screens": [
+    {
+     "id": "5b",
+     "action": "Open the take-aways; Finish",
+     "merrill": "Integration",
+     "gagne": [
+      9
+     ],
+     "sl": {
+      "scene": "5 Wrap",
+      "slide": "5b Take-aways",
+      "layers": "About (from the menu)",
+      "states": "-",
+      "vars": "-",
+      "trig": "Buttons open the PDFs in a new window; Finish sets completion and exits",
+      "player": "Finish"
+     }
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "D1",
+   "visit": "gord",
+   "kind": "action",
+   "skills": [
+    "read",
+    "act"
+   ],
+   "eos": [
+    "EO1",
+    "EO2"
+   ],
+   "prompt": "You're set up at the kitchen table. What do you do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mix today's dose now, so it's ready to hang once his line is in and his vitals are done."
+    },
+    {
+     "key": "B",
+     "text": "Take his vitals and ask the infection questions, then mix the dose only once he's cleared."
+    },
+    {
+     "key": "C",
+     "text": "Start the saline line and mix the dose while you ask Gord the infection questions."
+    }
+   ],
+   "correct": "B",
+   "right": {
+    "feedback": "Screening first. Under the new monograph, a dose mixed before he's cleared can't wait until he is."
+   },
+   "wrong": {
+    "*": {
+     "img": "bag_waste",
+     "lines": [
+      "d1_cons_nar"
+     ],
+     "feedback": "Screen before you mix. The eight-hour limit means a dose prepared early is wasted if the infusion is held."
+    }
+   },
+   "why": "Screen before you mix. The eight-hour limit means a dose prepared early is wasted if the infusion is held.",
+   "taught": {
+    "href": "#watch/w2_claire",
+    "label": "Claire's visit: ask before you mix"
+   }
+  },
+  {
+   "id": "D2",
+   "visit": "gord",
+   "kind": "action",
+   "required": true,
+   "skills": [
+    "act"
+   ],
+   "eos": [
+    "EO3"
+   ],
+   "prompt": "You've checked him, and nothing is mixed yet. What do you do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Go ahead with the infusion and watch him closely, since he's been stable on five infusions so far."
+    },
+    {
+     "key": "B",
+     "text": "Hold today's infusion, call his prescriber as the protocol says, and tell Gord and Marie why."
+    },
+    {
+     "key": "C",
+     "text": "Give him acetaminophen, recheck his temperature in thirty minutes, and go ahead if it has come down."
+    }
+   ],
+   "correct": "B",
+   "right": {
+    "img": "gord_held",
+    "lines": [
+     "d2_right_maya",
+     1000,
+     "d2_right_gord",
+     "d2_right_marie"
+    ],
+    "feedback": "Right. With signs of infection, the infusion waits, and the prescriber decides what's next."
+   },
+   "wrong": {
+    "*": {
+     "img": "gord_hospital",
+     "imgNote": "Two days later",
+     "back": {
+      "img": "gord_held",
+      "lines": [
+       "d2_back_nar"
+      ]
+     },
+     "lines": [
+      "d2_cons_nar"
+     ],
+     "feedback": "With a fever and a new cough, the new warning says don't start. Bringing the temperature down only hides the sign you need to see."
+    }
+   },
+   "why": "With a fever and a new cough, the new warning says don't start. Bringing the temperature down only hides the sign you need to see.",
+   "taught": {
+    "href": "#watch/w3_claire",
+    "label": "Claire's visit: the infection check"
+   }
+  },
+  {
+   "id": "D3",
+   "visit": "gord",
+   "kind": "action",
+   "skills": [
+    "teach"
+   ],
+   "eos": [
+    "EO7"
+   ],
+   "prompt": "Is Gord's fever something you report to the drug safety line?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes. A possible serious infection in a patient on Quellara is a possible adverse event, so you report it today."
+    },
+    {
+     "key": "B",
+     "text": "No. Nothing happened during an infusion, so it goes in your visit note and the prescriber decides about it."
+    },
+    {
+     "key": "C",
+     "text": "Only if the prescriber confirms it's an infection caused by Quellara, so you record it and wait for the call."
+    }
+   ],
+   "correct": "A",
+   "right": {
+    "feedback": "Right. You report what you saw, within one business day. Working out whether the drug caused it is the drug safety team's job, not yours."
+   },
+   "wrong": {
+    "*": {
+     "card": "email",
+     "feedback": "Report a possible adverse event even when the cause isn't known. Waiting for a diagnosis is what makes reports late."
+    }
+   },
+   "why": "Report a possible adverse event even when the cause isn't known. Waiting for a diagnosis is what makes reports late.",
+   "taught": {
+    "href": "#watch/w8_claire",
+    "label": "Claire's visit: reporting the hives"
+   }
+  },
+  {
+   "id": "D4",
+   "visit": "gord",
+   "kind": "action",
+   "skills": [
+    "teach"
+   ],
+   "eos": [
+    "EO6"
+   ],
+   "prompt": "What do you do about the leaflet on the fridge?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave it where it is for today, since the changes in this update are mostly for the nurses."
+    },
+    {
+     "key": "B",
+     "text": "Swap in version 4 and point out the new section on when to call you right away."
+    },
+    {
+     "key": "C",
+     "text": "Swap in version 4, then ask Gord to tell you in his own words when he would call you."
+    }
+   ],
+   "correct": "C",
+   "right": {
+    "feedback": null
+   },
+   "wrong": {
+    "B": {
+     "feedbackAfterD4b": "Swapping the leaflet is half of it. Asking him to say it back is how you find out what he took from it."
+    },
+    "A": {
+     "img": "fridge_leaflet",
+     "imgNote": "A month later",
+     "lines": [
+      "d4_cons_nar"
+     ],
+     "feedback": "The leaflet is the patient's copy of the change. Version 4 goes in at the next visit, with a quick teach-back."
+    }
+   },
+   "why": "The leaflet is the patient's copy of the change. Version 4 goes in at the next visit, with a quick teach-back.",
+   "scoringNote": "D4 counts as right only if the learner picked C and then B.",
+   "taught": {
+    "href": "#watch/w9_claire",
+    "label": "Claire's visit: Mr. Doucet's teach-back"
+   }
+  },
+  {
+   "id": "D4b",
+   "visit": "gord",
+   "kind": "speech",
+   "partOf": "D4",
+   "skills": [
+    "teach"
+   ],
+   "eos": [
+    "EO6"
+   ],
+   "prompt": "So I call you if I get a fever over thirty-nine or so?",
+   "promptSpeaker": "GORD",
+   "promptLine": "d4_gord",
+   "options": [
+    {
+     "key": "A",
+     "text": "Close. Over thirty-nine, call me that day. If it's lower than that, rest up and keep an eye on it.",
+     "line": "d4b_A_maya"
+    },
+    {
+     "key": "B",
+     "text": "Any fever at all, or chills, or a new cough, or burning when you pee. Call me that same day.",
+     "line": "d4b_B_maya"
+    },
+    {
+     "key": "C",
+     "text": "That's right. And if it's still there after two days, call your family doctor about it.",
+     "line": "d4b_C_maya"
+    }
+   ],
+   "correct": "B",
+   "right": {
+    "lines": [
+     "d4b_right_gord",
+     "d4b_right_marie"
+    ]
+   },
+   "wrong": {
+    "*": {
+     "lines": [
+      "d4b_wrong_nar"
+     ],
+     "feedback": "Version 4 says any fever. Teach-back only works if you correct what he says back."
+    }
+   }
+  },
+  {
+   "id": "D5",
+   "visit": "gord",
+   "kind": "note",
+   "skills": [
+    "teach"
+   ],
+   "eos": [
+    "EO8"
+   ],
+   "prompt": "Which visit note would you save?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Infusion 6 held. T 38.3, cough since Dec 13. Dr. Robichaud's office called 09:52, to assess today. Possible AE reported to drug safety, ref QS-2291. CIG v4 given, teach-back done."
+    },
+    {
+     "key": "B",
+     "text": "Infusion 6 held. T 38.3, cough since Dec 13. Dr. Robichaud's office called 09:52, to assess today. CIG v4 given, teach-back done. Patient and wife understand when to call the nurse."
+    },
+    {
+     "key": "C",
+     "text": "Infusion 6 held for fever and cough. Dr. Robichaud's office called, to assess today. Possible AE reported to drug safety, ref QS-2291. Leaflet updated and patient education given."
+    }
+   ],
+   "correct": "A",
+   "right": {
+    "feedback": "That note would stand up in an audit: what you found, who you called and when, the report, and the leaflet version."
+   },
+   "wrong": {
+    "*": {
+     "feedback": "A complete note has what you found, who you called and when, the safety report, and which leaflet version the patient has."
+    }
+   },
+   "why": "A complete note has what you found, who you called and when, the safety report, and which leaflet version the patient has.",
+   "taught": {
+    "href": "#watch/ACT5",
+    "label": "Claire's visit: checking the note"
+   }
+  },
+  {
+   "id": "D6",
+   "visit": "helene",
+   "kind": "action",
+   "skills": [
+    "act"
+   ],
+   "eos": [
+    "EO4"
+   ],
+   "prompt": "It's 4:05. What do you do with this dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use it. It's been refrigerated the whole time, and the label says it's good for twenty-four hours."
+    },
+    {
+     "key": "B",
+     "text": "Discard it and mix a new one. It expired at 3:50, eight hours after it was mixed, and the label's out of date."
+    },
+    {
+     "key": "C",
+     "text": "Use it if you can start before 4:30, since it's still well inside the day it was prepared for."
+    }
+   ],
+   "correct": "B",
+   "right": {
+    "feedback": "Right. Mixed at 7:50, so the discard-by time was 3:50. And the label template still says twenty-four hours. Flag it to Claire so it gets fixed for everyone.",
+    "card": "flag"
+   },
+   "wrong": {
+    "*": {
+     "img": "clinic_nurse_check",
+     "lines": [
+      "d6_cons_nar"
+     ],
+     "feedback": "After dilution, Quellara must be used within eight hours. Mixed at 7:50 means discard by 3:50, whatever the old label says."
+    }
+   },
+   "why": "After dilution, Quellara must be used within eight hours. Mixed at 7:50 means discard by 3:50, whatever the old label says.",
+   "taught": {
+    "href": "#try-redline/1",
+    "label": "The redline: edit 1, use within eight hours"
+   }
+  },
+  {
+   "id": "D7",
+   "visit": "helene",
+   "kind": "action",
+   "skills": [
+    "read",
+    "act"
+   ],
+   "eos": [
+    "EO5"
+   ],
+   "prompt": "The infusion's finished. How long do you watch Hélène before she goes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thirty minutes, the same observation time every Quellara patient has always had after an infusion."
+    },
+    {
+     "key": "B",
+     "text": "Sixty minutes, because the new monograph asks for that after the first and second infusions."
+    },
+    {
+     "key": "C",
+     "text": "No observation, because she had no reaction at all during her first infusion last month."
+    }
+   ],
+   "correct": "B",
+   "right": {
+    "feedback": "Right. Sixty minutes for infusions one and two. This is her second, so it's the last time."
+   },
+   "wrong": {
+    "*": {
+     "img": "helene_car",
+     "imgNote": "On the drive home",
+     "back": {
+      "img": "helene_chair",
+      "lines": [
+       "d7_back_nar"
+      ]
+     },
+     "lines": [
+      "d7_cons_nar"
+     ],
+     "feedback": "Reactions can still come later after an early infusion. That's why the watch is sixty minutes for the first two."
+    }
+   },
+   "why": "Reactions can still come later after an early infusion. That's why the watch is sixty minutes for the first two.",
+   "taught": {
+    "href": "#try-redline/3",
+    "label": "The redline: edit 3, the longer watch"
+   }
+  },
+  {
+   "id": "D8",
+   "visit": "helene",
+   "kind": "speech",
+   "skills": [
+    "teach"
+   ],
+   "eos": [
+    "EO6"
+   ],
+   "prompt": "What do you say to Sophie?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I get it. The new guidance asks for sixty minutes after the first two infusions. Today is the last time.",
+     "line": "d8_A_maya"
+    },
+    {
+     "key": "B",
+     "text": "I'm sorry, it's the company's policy now, so there's really nothing I'm able to do about it today.",
+     "line": "d8_B_maya"
+    },
+    {
+     "key": "C",
+     "text": "If she feels okay and promises to call us if anything changes at home, she can head out now.",
+     "line": "d8_C_maya"
+    }
+   ],
+   "correct": "A",
+   "right": {
+    "lines": [
+     "d8_right_sophie",
+     "d8_right_helene"
+    ],
+    "feedback": "Giving the reason, and saying it's the last time, is what keeps people in the chair."
+   },
+   "wrong": {
+    "B": {
+     "feedback": "'It's policy' doesn't help Sophie decide. Telling her why, and for how long, does."
+    },
+    "C": {
+     "img": "helene_car",
+     "imgNote": "On the drive home",
+     "lines": [
+      "d7_cons_nar"
+     ],
+     "feedback": "Sixty minutes is the observation time after the second infusion. She stays."
+    }
+   },
+   "why": "Giving the reason, and saying it's the last time, is what keeps people in the chair.",
+   "taught": {
+    "href": "#watch/w6_claire",
+    "label": "Claire's visit: the longer watch"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "id": "ACT1",
+   "kind": "ask",
+   "title": "Ask Mr. Doucet the infection questions.",
+   "after": "w3_claire",
+   "items": [
+    {
+     "id": "a1",
+     "text": "Any fever or chills?",
+     "lines": [
+      "wa1_doucet"
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "Any new cough?",
+     "lines": [
+      "wa2_doucet"
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "Any burning when you pass urine?",
+     "lines": [
+      "wa3_doucet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ACT2",
+   "kind": "label",
+   "title": "Mixed at 10:15 AM. When do you discard it?",
+   "start": 10.25,
+   "answer": 18.25,
+   "button": "Write it on the label",
+   "right": "w5_claire",
+   "wrong": "w5x_claire"
+  },
+  {
+   "id": "ACT3",
+   "kind": "wait",
+   "title": "Stay with Mr. Doucet.",
+   "button": "Wait 10 more minutes",
+   "steps": [
+    "He asks about lunch again.",
+    "He's telling you about his grandson's hockey team.",
+    "Under the old monograph, you'd be leaving now."
+   ],
+   "img": "doucet_hives",
+   "lines": [
+    "wa4_doucet"
+   ],
+   "after": "w7_claire"
+  },
+  {
+   "id": "ACT4",
+   "kind": "choose",
+   "title": "Has he got it?",
+   "before": "wa5_doucet",
+   "quote": true,
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes. He knows that a fever is a reason to call you."
+    },
+    {
+     "key": "B",
+     "text": "Not yet. He'd wait two days before he called you."
+    }
+   ],
+   "correct": "B",
+   "after": "w10_claire"
+  },
+  {
+   "id": "ACT5",
+   "kind": "choose",
+   "title": "Claire's visit note is missing one thing. What is it?",
+   "note": "Infusion 1 given. Mixed 10:15, discard by 18:15. Hives at 40 min, settled. Dr. Roy's office called 12:15. Possible adverse event reported, ref QS-2274. New leaflet given, teach-back done.",
+   "options": [
+    {
+     "key": "B",
+     "text": "What Claire thinks caused the hives"
+    },
+    {
+     "key": "A",
+     "text": "Which leaflet version he has now"
+    },
+    {
+     "key": "C",
+     "text": "When his next infusion is booked"
+    }
+   ],
+   "correct": "A",
+   "after": "w11_claire"
+  }
+ ],
+ "changes": [
+  "Check for infection first",
+  "Use within 8 hours",
+  "Watch 60 minutes after infusions 1 and 2",
+  "Swap in leaflet version 4"
+ ],
+ "guess": {
+  "heading": "Whose visit does this update change?",
+  "sub": "Pick everyone you think it affects. It isn't scored, and we'll come back to it.",
+  "people": [
+   "gord",
+   "helene",
+   "arthur"
+  ],
+  "button": "Keep my guess",
+  "line": "g0_nar",
+  "yes": "t3b_guess_yes_claire",
+  "no": "t3b_guess_no_claire"
+ },
+ "find": {
+  "id": "FIND",
+  "title": "Check Gord before you mix anything.",
+  "found": "What you found",
+  "items": [
+   {
+    "id": "temp",
+    "text": "Take his temperature",
+    "img": "gord_thermo",
+    "overlay": "thermo",
+    "lines": [
+     "dq_temp_maya"
+    ],
+    "found": "Temperature 38.3 °C",
+    "hot": true
+   },
+   {
+    "id": "cough",
+    "text": "Ask about his cough",
+    "lines": [
+     "dq_cough_gord",
+     "dq_cough_marie"
+    ],
+    "found": "Cough since Sunday",
+    "hot": true
+   },
+   {
+    "id": "fever",
+    "text": "Ask about fever or chills",
+    "lines": [
+     "dq_fever_gord"
+    ],
+    "found": "Felt hot last night",
+    "hot": true
+   },
+   {
+    "id": "burn",
+    "text": "Ask about burning when he pees",
+    "lines": [
+     "dq_burn_gord"
+    ],
+    "found": "No burning"
+   }
+  ]
+ },
+ "monograph": {
+  "title": "Quellara (renvitamab) Product Monograph · Revised December 15, 2026 · FICTIONAL",
+  "titleParts": [
+   "Quellara (renvitamab)",
+   "Product Monograph",
+   "Revised December 15, 2026",
+   "FICTIONAL"
+  ],
+  "sub": "Excerpt with tracked changes. Fictional product. Not a real monograph.",
+  "sections": [
+   {
+    "id": "s1",
+    "edit": 1,
+    "part": "Part I: Health Professional Information",
+    "heading": "Storage, stability and handling",
+    "paras": [
+     [
+      {
+       "k": "same",
+       "t": "Store unopened vials refrigerated at 2 °C to 8 °C in the original carton to protect from light. Do not freeze or shake.",
+       "ring": false
+      }
+     ],
+     [
+      {
+       "k": "same",
+       "t": "Dilute with 0.9% sodium chloride to a final volume of 250 mL.",
+       "ring": false
+      },
+      {
+       "k": "del",
+       "t": "The diluted solution may be stored refrigerated for up to 24 hours before use.",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "After dilution, use the solution within 8 hours. Discard any unused solution.",
+       "ring": true
+      },
+      {
+       "k": "ins",
+       "t": "Record the time of preparation and the discard-by time on the infusion bag label.",
+       "ring": false
+      }
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "edit": 2,
+    "heading": "Warnings and precautions: serious infections",
+    "paras": [
+     [
+      {
+       "k": "same",
+       "t": "Quellara may lower the ability of the immune system to fight infections. Serious infections, some leading to hospitalization, have been reported in patients receiving Quellara.",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "Do not start an infusion in a patient with an active serious infection.",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "Assess each patient for fever, a new or worsening cough, or other signs of infection before each infusion.",
+       "ring": true
+      }
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "edit": 3,
+    "heading": "Infusion-related reactions",
+    "paras": [
+     [
+      {
+       "k": "same",
+       "t": "Infusion-related reactions, including hives, flushing, chills and shortness of breath, may occur during or after the infusion. If a reaction occurs, slow or stop the infusion and treat as appropriate.",
+       "ring": false
+      },
+      {
+       "k": "del",
+       "t": "Observe patients for 30 minutes after each infusion.",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "Observe patients for 60 minutes after the first and second infusions, and for 30 minutes after each later infusion.",
+       "ring": true
+      }
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "edit": 4,
+    "part": "Part III: Patient Medication Information",
+    "heading": "What should I watch for? (new section)",
+    "paras": [
+     [
+      {
+       "k": "ins",
+       "t": "This part is written for patients. It is given to each patient as the Consumer Information Guide, version 4, which replaces version 3.",
+       "ring": true
+      }
+     ],
+     [
+      {
+       "k": "ins",
+       "t": "Call your nurse or doctor right away if you have: fever, chills, a new or worse cough, burning when you pass urine, or other signs of infection.",
+       "ring": false
+      }
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "edit": 5,
+    "part": "Part II: Scientific Information",
+    "heading": "Clinical trials",
+    "paras": [
+     [
+      {
+       "k": "same",
+       "t": "The efficacy and safety of Quellara were studied in two 52-week trials in adults with a chronic inflammatory condition.",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "Two-year results from the open-label extension study have been added (Table 14).",
+       "ring": true
+      }
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "edit": 6,
+    "heading": "Sponsor information",
+    "paras": [
+     [
+      {
+       "k": "same",
+       "t": "Larkspur Biologics Canada Inc. (fictional)",
+       "ring": false
+      },
+      {
+       "k": "del",
+       "t": "100 Water Street, Suite 400, Halifax, Nova Scotia",
+       "ring": false
+      },
+      {
+       "k": "ins",
+       "t": "2 Harbourfront Lane, Suite 900, Halifax, Nova Scotia",
+       "ring": true
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "edits": [
+  {
+   "n": 1,
+   "section": "Storage, stability and handling",
+   "q1": "yes",
+   "q2": "all",
+   "right": "t3a_e1_right_claire",
+   "wrong": "t3a_e1_wrong_claire",
+   "short": "Use within 8 hours after dilution (was 24 hours refrigerated)",
+   "bedside": "Yes, every patient.",
+   "rating": "every"
+  },
+  {
+   "n": 2,
+   "section": "Warnings and precautions: serious infections",
+   "q1": "yes",
+   "q2": "all",
+   "right": "t3a_e2_right_claire",
+   "wrong": "t3a_e2_wrong_claire",
+   "short": "Screen for infection before each infusion; do not start if present",
+   "bedside": "Yes, every patient.",
+   "rating": "every"
+  },
+  {
+   "n": 3,
+   "section": "Infusion-related reactions",
+   "q1": "yes",
+   "q2": "helene",
+   "right": "t3a_e3_right_claire",
+   "wrong": "t3a_e3_wrong_claire",
+   "short": "Observe 60 minutes after infusions 1 and 2 (was 30 for all)",
+   "bedside": "Yes, only for patients on infusion 1 or 2.",
+   "rating": "first2"
+  },
+  {
+   "n": 4,
+   "section": "Part III, Patient Medication Information",
+   "q1": "yes",
+   "q2": "all",
+   "right": "t3a_e4_right_claire",
+   "wrong": "t3a_e4_wrong_claire",
+   "short": "Leaflet version 4: new \"call right away\" section",
+   "bedside": "Yes, patient education.",
+   "rating": "edu"
+  },
+  {
+   "n": 5,
+   "section": "Clinical trials",
+   "q1": "no",
+   "q2": null,
+   "right": "t3a_e5_right_claire",
+   "wrong": "t3a_e5_wrong_claire",
+   "short": "Two-year extension data added",
+   "bedside": "No.",
+   "rating": "none"
+  },
+  {
+   "n": 6,
+   "section": "Sponsor information",
+   "q1": "no",
+   "q2": null,
+   "right": "t3a_e6_right_claire",
+   "wrong": "t3a_e6_wrong_claire",
+   "short": "New mailing address",
+   "bedside": "No.",
+   "rating": "none"
+  }
+ ],
+ "redlineUi": {
+  "q1": "Does this change what you do at the bedside?",
+  "yes": "Yes",
+  "no": "No",
+  "q2": "Whose visit does it change on Thursday?",
+  "q2opts": [
+   {
+    "key": "all",
+    "text": "All three patients"
+   },
+   {
+    "key": "helene",
+    "text": "Only Hélène, on her 2nd infusion"
+   },
+   {
+    "key": "others",
+    "text": "Only Gord and Arthur, on their 6th and 11th"
+   }
+  ],
+  "noChange": "No change at the bedside",
+  "showWhere": "Show me where",
+  "showAnswer": "Show me the answer",
+  "shownTag": "Answer shown",
+  "progress": "4 of 6 sorted",
+  "added": "Added",
+  "removed": "Removed",
+  "editLabel": "Edit 1 of 6"
+ },
+ "prep": {
+  "title": "Field Nurse Drive · Thursday, Dec 17",
+  "rows": [
+   {
+    "id": "gord",
+    "name": "Gord Belliveau",
+    "infusion": 6,
+    "obs": 30,
+    "leaflet": 4
+   },
+   {
+    "id": "helene",
+    "name": "Hélène Cormier",
+    "infusion": 2,
+    "obs": 60,
+    "leaflet": 4
+   },
+   {
+    "id": "arthur",
+    "name": "Arthur LeBlanc",
+    "infusion": 11,
+    "obs": 30,
+    "leaflet": 4
+   }
+  ],
+  "obsLabel": "Observation to book",
+  "obsOpts": [
+   "30 minutes",
+   "60 minutes"
+  ],
+  "leafLabel": "Leaflet to bring",
+  "leafOpts": [
+   "Version 3",
+   "Version 4"
+  ],
+  "check": "Check",
+  "fixMark": "Check this",
+  "okMark": "Looks right",
+  "sheetTitle": "The revised monograph",
+  "transition": "Thursday. Your first answer counts from here.",
+  "transitionBody": "Eight decisions, two visits, no hints. You pass with 7 of 8 right on the first try. One of them is a safety decision, and it has to be right."
+ },
+ "ui": {
+  "notification": {
+   "app": "Education team",
+   "text": "Quellara monograph revised. Your update is ready. Due before your next Quellara visit.",
+   "time": "4:52 PM"
+  },
+  "visitList": {
+   "title": "Thursday, Dec 17",
+   "rows": [
+    "Gord Belliveau, Shediac, 9:30, infusion 6",
+    "Hélène Cormier, clinic, 1:30, infusion 2",
+    "Arthur LeBlanc, Moncton, 3:30, infusion 11"
+   ]
+  },
+  "leafletV3": {
+   "title": "Quellara: what you need to know",
+   "version": "Version 3"
+  },
+  "thermo": "38.3 °C",
+  "call": {
+   "title": "Phone call",
+   "text": "Called Dr. Robichaud's office, 9:52. Infusion held. Prescriber to assess today."
+  },
+  "email": {
+   "from_": "Drug safety",
+   "when": "Two weeks later",
+   "subject": "Reporting timeline",
+   "text": "Drug safety: a possible serious infection in a Quellara patient was recorded on Dec 17 but reported on Dec 30. Please review the reporting timeline."
+  },
+  "label": {
+   "lines": [
+    "Quellara (renvitamab)",
+    "for: H. Cormier",
+    "Prepared 07:50 Dec 17",
+    "Store refrigerated",
+    "Use within 24 h"
+   ],
+   "pharmacy": "Clinic pharmacy · Moncton",
+   "zoom": "Zoom in on the label",
+   "clock": "Clinic clock"
+  },
+  "flag": "Flagged to the education team: label template still says 24 h.",
+  "reportingNote": "The one-business-day reporting timeline is an example. Your program's SOP sets the real one."
+ },
+ "skills": [
+  {
+   "id": "read",
+   "name": "Read the change",
+   "eos": [
+    "EO1"
+   ]
+  },
+  {
+   "id": "act",
+   "name": "Act at the bedside",
+   "eos": [
+    "EO2",
+    "EO3",
+    "EO4",
+    "EO5"
+   ]
+  },
+  {
+   "id": "teach",
+   "name": "Teach and report",
+   "eos": [
+    "EO6",
+    "EO7",
+    "EO8"
+   ]
+  }
+ ],
+ "objectives": [
+  {
+   "id": "EO1",
+   "skill": "read",
+   "text": "Tell which monograph changes alter bedside practice, and for which patients",
+   "tried": "First guess, redline review, Thursday prep",
+   "scored": "D1"
+  },
+  {
+   "id": "EO2",
+   "skill": "act",
+   "text": "Screen for infection before preparing the dose",
+   "tried": "Ride along, your turn 1",
+   "scored": "D1"
+  },
+  {
+   "id": "EO3",
+   "skill": "act",
+   "text": "Hold the infusion and escalate when screening finds signs of infection",
+   "tried": "Watch example",
+   "scored": "D2 (required)"
+  },
+  {
+   "id": "EO4",
+   "skill": "act",
+   "text": "Work out the new in-use limit from a preparation label",
+   "tried": "Ride along, your turn 2; redline edit 1",
+   "scored": "D6"
+  },
+  {
+   "id": "EO5",
+   "skill": "act",
+   "text": "Apply the observation period that fits the patient's infusion number",
+   "tried": "Ride along, your turn 3; Thursday prep",
+   "scored": "D7"
+  },
+  {
+   "id": "EO6",
+   "skill": "teach",
+   "text": "Replace an outdated Consumer Information Guide and check understanding with teach-back",
+   "tried": "Ride along, your turn 4",
+   "scored": "D4, D8"
+  },
+  {
+   "id": "EO7",
+   "skill": "teach",
+   "text": "Recognise a possible adverse event and report it within the program's timeline",
+   "tried": "Watch example",
+   "scored": "D3"
+  },
+  {
+   "id": "EO8",
+   "skill": "teach",
+   "text": "Write a complete visit note",
+   "tried": "Ride along, your turn 5",
+   "scored": "D5"
+  }
+ ],
+ "results": {
+  "passed": "You passed",
+  "notYet": "Not yet",
+  "rule": "Pass = 7 of 8 first-try, with D2 right.",
+  "ruleLong": "You pass with 7 of 8 checks right on the first try, and D2, holding Gord's infusion, has to be one of them.",
+  "firstTry": "first try: n of m",
+  "retake": "Retake the visits",
+  "finish": "Finish"
+ },
+ "takeaways": [
+  {
+   "id": "card",
+   "text": "The bedside card: what changed in Quellara, December 2026",
+   "href": "docs/Quellara-update-bedside-card.pdf",
+   "button": "Open the bedside card"
+  },
+  {
+   "id": "leaflet",
+   "text": "Patient leaflet, version 4: the new section",
+   "href": "docs/Leaflet-version-4.pdf",
+   "button": "Open the leaflet"
+  },
+  {
+   "id": "huddle",
+   "text": "Next: Claire's 30-minute huddle, using the most-missed decision from your region",
+   "href": "docs/RNE-huddle-guide.pdf",
+   "button": "Open the huddle guide"
+  }
+ ],
+ "about": "This is a learning-design sample with a made-up drug, monograph, patients and program rules. It hasn't had clinical review and isn't clinical guidance. Made by Zulqar Nayen. Not affiliated with Cencora or Innomar Strategies.",
+ "gagne": {
+  "1": "Gain attention",
+  "2": "Inform learners of objectives",
+  "3": "Stimulate recall of prior learning",
+  "4": "Present the content",
+  "5": "Provide learning guidance",
+  "6": "Elicit performance (practice)",
+  "7": "Provide feedback",
+  "8": "Assess performance",
+  "9": "Enhance retention and transfer"
+ },
+ "images": [
+  {
+   "id": "car_evening",
+   "alt": "Maya in a parked car at dusk, snow, writing on a tablet",
+   "zone": "bottom",
+   "focus": "38% 40%",
+   "tint": "#3c4a63"
+  },
+  {
+   "id": "car_phone_close",
+   "alt": "Maya's phone in her hand in the car",
+   "zone": "phone-screen",
+   "focus": "50% 45%",
+   "tint": "#33425a"
+  },
+  {
+   "id": "visit_list_close",
+   "alt": "Maya's tablet on her lap",
+   "zone": "tablet-screen",
+   "focus": "50% 50%",
+   "tint": "#3a4860"
+  },
+  {
+   "id": "doucet_watch",
+   "alt": "Claire and Mr. Doucet at his table after the infusion, the IV pole beside him",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#73664f"
+  },
+  {
+   "id": "doucet_hives",
+   "alt": "Mr. Doucet scratching a few raised hives on his forearm, Claire leaning in",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#73664f"
+  },
+  {
+   "id": "claire_call",
+   "alt": "Claire at a desk on a video call, warm office, second monitor",
+   "zone": "right",
+   "focus": "30% 40%",
+   "tint": "#6d5d4c"
+  },
+  {
+   "id": "worked_example_1",
+   "alt": "Claire takes Mr. Doucet's vitals at his dining table",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#76684f"
+  },
+  {
+   "id": "worked_example_2",
+   "alt": "Claire writes the mixing time and discard-by time on the infusion bag label",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#73664f"
+  },
+  {
+   "id": "worked_example_3",
+   "alt": "Claire hands Mr. Doucet the new leaflet and they talk it through",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#7a6a52"
+  },
+  {
+   "id": "gord_kitchen_establishing",
+   "alt": "Gord at the table, Marie at the counter, sea through the window, Maya's bag",
+   "zone": "bottom",
+   "focus": "45% 30%",
+   "tint": "#7b6c58"
+  },
+  {
+   "id": "gord_cough",
+   "alt": "Gord coughing into his elbow at the kitchen table, Marie behind him with her arms folded",
+   "zone": "bottom",
+   "focus": "50% 30%",
+   "tint": "#7b6c58"
+  },
+  {
+   "id": "gord_thermo",
+   "alt": "Maya's hand holding a thermometer, its screen toward us, Gord behind it",
+   "zone": "thermo-screen",
+   "focus": "50% 40%",
+   "tint": "#7b6c58"
+  },
+  {
+   "id": "gord_held",
+   "alt": "Gord giving in with half a smile, Marie's hand on his shoulder, Maya at the table",
+   "zone": "bottom",
+   "focus": "50% 30%",
+   "tint": "#7b6c58"
+  },
+  {
+   "id": "maya_phone",
+   "alt": "Maya on a phone call by the kitchen window, Gord and Marie at the table behind her",
+   "zone": "bottom",
+   "focus": "45% 30%",
+   "tint": "#7b6c58"
+  },
+  {
+   "id": "maya_car_day",
+   "alt": "Maya in her parked car in morning light, writing on a tablet",
+   "zone": "bottom",
+   "focus": "42% 35%",
+   "tint": "#6c7a86"
+  },
+  {
+   "id": "gord_better",
+   "alt": "Gord back at his kitchen table a week later, looking well, Marie laughing",
+   "zone": "bottom",
+   "focus": "50% 30%",
+   "tint": "#8a7a5c"
+  },
+  {
+   "id": "bag_waste",
+   "alt": "A mixed IV bag going into a pharmaceutical waste bin",
+   "zone": "bottom",
+   "focus": "50% 50%",
+   "tint": "#5e6266"
+  },
+  {
+   "id": "gord_hospital",
+   "alt": "Gord in a hospital bed with nasal oxygen, Marie beside him",
+   "zone": "bottom",
+   "focus": "45% 30%",
+   "tint": "#6c7a80"
+  },
+  {
+   "id": "fridge_leaflet",
+   "alt": "Same fridge, closer",
+   "zone": "leaflet",
+   "focus": "50% 40%",
+   "tint": "#8c7c66"
+  },
+  {
+   "id": "teachback",
+   "alt": "Maya and Gord at the table, new leaflet between them, Gord talking",
+   "zone": "bottom",
+   "focus": "50% 30%",
+   "tint": "#7d6b55"
+  },
+  {
+   "id": "clinic_establishing",
+   "alt": "Infusion clinic, recliners, snow at the window, a clinic wall clock just after four",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#66737a"
+  },
+  {
+   "id": "clinic_label",
+   "alt": "Gloved hands holding a mixed IV bag with a large label at the clinic fridge",
+   "zone": "label",
+   "focus": "50% 45%",
+   "tint": "#66737a"
+  },
+  {
+   "id": "helene_leaving",
+   "alt": "Hélène leaving the clinic in her coat with the leaflet, Sophie holding the door",
+   "zone": "bottom",
+   "focus": "50% 35%",
+   "tint": "#4a5566"
+  },
+  {
+   "id": "clinic_nurse_check",
+   "alt": "Charge nurse's hand stopping a pump, checking a bag",
+   "zone": "bottom",
+   "focus": "50% 40%",
+   "tint": "#5f6d73"
+  },
+  {
+   "id": "helene_chair",
+   "alt": "Hélène in a recliner with an IV, Sophie beside her on a phone",
+   "zone": "bottom",
+   "focus": "45% 30%",
+   "tint": "#6a7476"
+  },
+  {
+   "id": "helene_car",
+   "alt": "Hélène in a car passenger seat, hives on forearm, Sophie driving and glancing",
+   "zone": "bottom",
+   "focus": "45% 35%",
+   "tint": "#4a5566"
+  }
+ ],
+ "faces": [
+  "face_maya",
+  "face_claire",
+  "face_gord",
+  "face_marie",
+  "face_helene",
+  "face_sophie",
+  "face_arthur",
+  "face_doucet"
+ ],
+ "pronunciation": [
+  [
+   "Quellara",
+   "kweh-LAR-ah"
+  ],
+  [
+   "renvitamab",
+   "ren-VIT-ah-mab"
+  ],
+  [
+   "Belliveau",
+   "BELL-ee-voh"
+  ],
+  [
+   "Thibodeau",
+   "TIB-uh-doh"
+  ],
+  [
+   "Arsenault",
+   "AR-suh-noh"
+  ],
+  [
+   "Cormier",
+   "COR-mee-ay"
+  ],
+  [
+   "Robichaud",
+   "ROB-ih-show"
+  ],
+  [
+   "Shediac",
+   "SHED-ee-ack"
+  ],
+  [
+   "Dieppe",
+   "dee-EPP"
+  ]
+ ]
+}

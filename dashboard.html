@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Readiness dashboard · Before the next infusion</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-page="dashboard.html"></header>
+
+<main id="main" class="page wide" tabindex="-1">
+  <p class="banner" id="banner"></p>
+
+  <div class="page-intro">
+    <h1>Readiness dashboard</h1>
+    <p class="lede">Who finished the Quellara update before their next Quellara visit, and which decision people missed most on the first try. This is Monday’s view, six days after the update went out.</p>
+  </div>
+  <p class="asof" id="asof"></p>
+
+  <section class="controls" aria-labelledby="filters-title">
+    <h2 id="filters-title" class="sr-only">Filters and reports</h2>
+    <div class="filters" role="group" aria-label="Filters">
+      <div class="field">
+        <label for="f-region">Region</label>
+        <select id="f-region"><option value="">All regions</option></select>
+      </div>
+      <div class="field">
+        <label for="f-program">Program</label>
+        <select id="f-program"><option value="">All programs</option></select>
+      </div>
+      <div class="check-field">
+        <input type="checkbox" id="f-next7">
+        <label for="f-next7" id="f-next7-label">Show only nurses with a visit in the next 7 days</label>
+      </div>
+    </div>
+    <p class="shown" id="shown" aria-live="polite"></p>
+    <div class="report-actions">
+      <button type="button" class="btn btn-primary" id="csv-btn"><span class="ico-slot" data-icon="download"></span>Download audit report (CSV)</button>
+      <button type="button" class="btn btn-quiet" id="summary-btn" aria-expanded="false" aria-controls="summary">Monthly summary</button>
+      <p class="csv-status" id="csv-status" aria-live="polite"></p>
+    </div>
+    <div class="summary" id="summary" hidden>
+      <h3 id="summary-title">Monthly summary, December 2026</h3>
+      <p id="summary-text"></p>
+      <p class="summary-note">Written from the numbers in this view, so it changes with the filters. Illustrative data.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="kpi-title">
+    <h2 id="kpi-title">Key numbers</h2>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="block" aria-labelledby="chart-title">
+    <h2 id="chart-title">First-try results by decision</h2>
+    <p class="block-intro" id="chart-intro"></p>
+    <ol class="bars" id="bars" aria-labelledby="chart-title"></ol>
+    <p class="most" id="most"></p>
+  </section>
+
+  <section class="block" aria-labelledby="you-title">
+    <h2 id="you-title">Your attempt</h2>
+    <div id="you"></div>
+  </section>
+
+  <section class="block" aria-labelledby="reg-title">
+    <h2 id="reg-title">By region</h2>
+    <div class="table-wrap" role="region" aria-labelledby="reg-title" tabindex="0">
+      <table class="data reg-table" id="reg-table">
+        <caption>Readiness by region, for the filters above (illustrative)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Region</th>
+            <th scope="col" class="num">Nurses with Quellara patients</th>
+            <th scope="col" class="num">Completed</th>
+            <th scope="col" class="num">Ready before visit</th>
+            <th scope="col" class="num">Average first-try score</th>
+            <th scope="col" class="num">Passed first try</th>
+            <th scope="col">Most missed</th>
+          </tr>
+        </thead>
+        <tbody id="reg-body"></tbody>
+        <tfoot id="reg-foot"></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <section class="note-box defs" aria-labelledby="defs-title">
+    <h2 id="defs-title">How the numbers are worked out</h2>
+    <dl>
+      <div><dt>Ready before the visit</dt><dd>Finished the update on or before the nurse’s first Quellara visit after it was released on Dec 15.</dd></div>
+      <div><dt>Visit already happened</dt><dd>Dec 16 to 18, before the report date. Visits from Dec 21 on are still ahead.</dd></div>
+      <div><dt>First try and pass</dt><dd>Each of the eight decisions counts once, on the first try. Pass is 7 of 8, with D2 (holding the infusion) right.</dd></div>
+      <div><dt>Positive screen</dt><dd>A fever of 38.0 °C or higher, or other signs of infection, at the check before the infusion. This is an illustrative rule.</dd></div>
+      <div><dt>Possible AE reported on time</dt><dd>An AE is an adverse event. On time here means within 1 business day of the visit. That’s an example timeline; the program’s SOP sets the real one.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot" data-auto></footer>
+<script src="data/script.js"></script>
+<script src="data/nurses.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

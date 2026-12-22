@@ -1,0 +1,62 @@
+/* Reviewer pages (the education team's side): nav, page frame, sections, tables, cards, banner. */
+.site-head { background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 50; }
+.site-head .bar { max-width: 1320px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 8px 20px; }
+.site-head .brand { font-family: var(--serif); font-weight: 600; font-size: 19px; color: #fff; text-decoration: none; white-space: nowrap; padding: 10px 0; }
+.site-head nav { flex: 1; min-width: 0; }
+.site-head nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 4px; justify-content: flex-end; }
+.site-head nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 10px; color: #dfe6ef; text-decoration: none;
+  font-size: 18px; font-weight: 600; border-radius: 8px; border-bottom: 3px solid transparent; }
+.site-head nav a:hover { color: #fff; background: rgba(255, 255, 255, .08); }
+.site-head nav a[aria-current="page"] { color: #fff; border-bottom-color: #7fc7c1; border-radius: 8px 8px 0 0; }
+.site-head .menu-toggle { display: none; }
+@media (max-width: 1100px) {
+  .site-head .bar { flex-wrap: wrap; }
+  .site-head .menu-toggle { display: inline-flex; margin-left: auto; color: #fff; }
+  .site-head nav { flex-basis: 100%; display: none; }
+  .site-head.open nav { display: block; }
+  .site-head nav ul { flex-direction: column; align-items: stretch; padding-bottom: 10px; }
+  .site-head nav a { width: 100%; }
+}
+
+.page { max-width: 1200px; margin: 0 auto; padding: 40px 24px 56px; }
+.page.wide { max-width: 1320px; }
+.page-intro { max-width: 68ch; }
+.kicker { font-family: var(--sans); font-size: var(--small); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--teal-d); margin: 0 0 8px; }
+.lede { font-size: clamp(20px, 1.6vw, 23px); color: var(--ink-2); }
+
+.banner { display: flex; gap: 12px; align-items: flex-start; background: var(--amber-l); border: 1px solid #e6c48f; border-left: 6px solid var(--amber);
+  color: var(--ink); padding: 12px 16px; border-radius: 8px; margin: 0 0 24px; font-weight: 600; }
+.banner svg { flex: none; width: 24px; height: 24px; color: var(--amber-t); margin-top: 2px; }
+
+.card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; box-shadow: var(--shadow); }
+.card h3 { margin-top: 0; }
+.grid { display: grid; gap: 20px; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+
+.note-box { background: var(--teal-l); border: 1px solid #b9d6d3; border-radius: 12px; padding: 18px 22px; }
+.note-box h3 { font-size: 22px; }
+
+/* tables */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+table.data { border-collapse: collapse; width: 100%; font-size: 18px; }
+table.data caption { text-align: left; font-weight: 700; padding: 12px 14px; font-size: 19px; }
+table.data th, table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+table.data thead th { background: #f3f1ec; font-weight: 700; position: sticky; top: 0; z-index: 1; }
+table.data tbody tr:last-child td { border-bottom: 0; }
+table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* reveal one section at a time; Continue is never locked, Show all opens everything */
+.reveal-section { padding: 32px 0 8px; border-top: 1px solid var(--line); }
+.reveal-section:first-of-type { border-top: 0; }
+.reveal-next { margin: 20px 0 8px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+
+.byline { font-size: var(--small); color: var(--muted); }
+
+@media print {
+  .site-head, .skip, .reveal-next, .no-print { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  .page { padding: 0; max-width: none; }
+  .card, .table-wrap { box-shadow: none; }
+  a { color: inherit; }
+}

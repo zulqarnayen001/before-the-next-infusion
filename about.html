@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Notes for reviewers · Before the next infusion</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/docpages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-page="about.html"></header>
+<main id="main" class="page notes" tabindex="-1">
+  <p class="kicker">Notes for reviewers</p>
+  <h1>About this sample</h1>
+  <p class="lede page-intro">A 20-minute module for field nurses on applying a revised product monograph, with the education team’s side of the same update: how the change was found, triaged, built, assigned, measured and followed up.</p>
+
+  <section class="sb-sec" aria-labelledby="h-in">
+    <h2 id="h-in">What’s in it</h2>
+    <ul>
+      <li><a href="lesson.html">The module</a>: a short film, a first guess, a ride-along visit with Claire where you act five times, coached practice on the redline and the Thursday prep board, then two scored visits and results by skill.</li>
+      <li><a href="watch.html">The monograph watch log</a> and the Quellara triage card.</li>
+      <li><a href="dashboard.html">The readiness dashboard</a>, with your own attempt beside the illustrative nurses.</li>
+      <li><a href="process.html">The process</a>, <a href="plan.html">the measurement plan</a>, <a href="storyboard.html">the storyboard</a> and <a href="build.html">the Storyline build map</a> with the recording script and QA results.</li>
+      <li>Three take-away PDFs: <a href="docs/Quellara-update-bedside-card.pdf" target="_blank" rel="noopener">the bedside card<span class="sr-only"> (PDF, opens in a new tab)</span></a>, <a href="docs/Leaflet-version-4.pdf" target="_blank" rel="noopener">the patient leaflet, version 4<span class="sr-only"> (PDF, opens in a new tab)</span></a> and <a href="docs/RNE-huddle-guide.pdf" target="_blank" rel="noopener">the RNE huddle guide<span class="sr-only"> (PDF, opens in a new tab)</span></a>.</li>
+      <li>A SCORM 2004 package of the module, built from the same files.</li>
+    </ul>
+  </section>
+
+  <section class="sb-sec" aria-labelledby="h-order">
+    <h2 id="h-order">A 15-minute review order</h2>
+    <ol class="order">
+      <li><a href="lesson.html#film">The opening film</a> <span class="min">2 min</span><br>Tuesday evening. The notification, and the three Quellara patients on Thursday.</li>
+      <li><a href="lesson.html#watch">Ride along with Claire</a> <span class="min">3 min</span><br>One visit under the new monograph. You ask the questions, time the label, wait out the watch, judge the teach-back and check the note.</li>
+      <li><a href="lesson.html#try-redline">Try: read the update</a> <span class="min">3 min</span><br>Answer one edit wrong to hear Claire’s hint and see the sentence ringed. Then the prep board.</li>
+      <li><a href="lesson.html#do-gord">Do: Gord’s visit</a> <span class="min">4 min</span><br>Scored, no hints. Miss D2 on purpose to see a consequence, then look at <a href="lesson.html#results">your results</a>.</li>
+      <li><a href="watch.html#quellara">The watch log</a> <span class="min">2 min</span><br>How the update was found on Health Canada’s Drug Product Database and triaged.</li>
+      <li><a href="dashboard.html">The dashboard</a> <span class="min">1 min</span><br>Your attempt next to the illustrative nurses; try the CSV and the monthly summary.</li>
+    </ol>
+  </section>
+
+  <section class="sb-sec" aria-labelledby="h-caution">
+    <h2 id="h-caution">Clinical caution</h2>
+    <p>This is a learning-design sample, not clinical guidance. The drug, the monograph and the program rules are made up and simplified. It has not had clinical review.</p>
+  </section>
+
+  <section class="sb-sec" aria-labelledby="h-a11y">
+    <h2 id="h-a11y">Accessibility</h2>
+    <p>The module aims at WCAG 2.2 AA. Here is what was tested and what wasn’t.</p>
+    <ul>
+      <li><b>Tested:</b> the whole module done with the keyboard only, at desktop and phone widths; automated checks with axe-core on every page and on the main module states (dialogs, the Your turn cards, results); every piece of text on 59 screens measured for size (18 px or larger) and contrast (4.5 to 1 or better, including captions over pictures); focus moving to each new chapter and into and out of dialogs; captions on by default and a full transcript of the film and the visit with Claire; no sideways scrolling at 390 px; one filled button per screen; colour never the only signal (icons and words on every right, missed and changed mark).</li>
+      <li><b>Not tested:</b> a full pass with a screen reader (JAWS or NVDA), real phones and tablets (only simulated sizes), 200% browser zoom screen by screen (each page was checked for reflow at 640 by 400 px, which is 1280 px at 200%, and the module at 390 px), and a real LMS (the SCORM package was run against a test API).</li>
+      <li><b>Known limits:</b> the painted scenes have short text descriptions, not full audio description.</li>
+    </ul>
+  </section>
+
+  <section class="sb-sec" aria-labelledby="h-made">
+    <h2 id="h-made">How it was made</h2>
+    <p>Zulqar designed the module and wrote the storyboard and every line of the script. The pictures and voices were generated with AI tools and checked by hand. The code was written with AI coding assistants, and every path was tested.</p>
+    <p class="small muted">Static HTML, CSS and JavaScript with no framework and no build step. Fonts: Source Sans 3 and Source Serif 4 (SIL Open Font License), served with the site. Nothing is loaded from other sites and nothing is tracked; your answers stay in this browser.</p>
+  </section>
+</main>
+<footer class="foot" data-auto></footer>
+<script src="data/script.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>
